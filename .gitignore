@@ -13,3 +13,12 @@ venv/
 
 # Pytest cache
 .pytest_cache/
+
+# Run logs
+logs/
+
+# Secrets and API keys
+.env
+.env.*
+*.key
+.streamlit/secrets.toml

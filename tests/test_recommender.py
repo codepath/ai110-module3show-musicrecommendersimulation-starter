@@ -59,3 +59,22 @@ def test_explain_recommendation_returns_non_empty_string():
     explanation = rec.explain_recommendation(user, song)
     assert isinstance(explanation, str)
     assert explanation.strip() != ""
+
+
+def test_recommend_never_returns_more_than_k_or_duplicates():
+    user = UserProfile("lofi", "chill", 0.4, True)
+    rec = make_small_recommender()
+
+    assert len(rec.recommend(user, k=1)) == 1
+    results = rec.recommend(user, k=10)
+    assert len(results) == 2
+    assert len({song.id for song in results}) == 2
+
+
+def test_explanation_names_the_matching_features():
+    user = UserProfile("pop", "happy", 0.8, False)
+    rec = make_small_recommender()
+
+    explanation = rec.explain_recommendation(user, rec.songs[0])
+    assert "genre match (pop)" in explanation
+    assert "High confidence" in explanation

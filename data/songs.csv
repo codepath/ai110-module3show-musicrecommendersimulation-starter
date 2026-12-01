@@ -9,3 +9,23 @@ id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness
 8,Night Drive Loop,Neon Echo,synthwave,moody,0.75,110,0.49,0.73,0.22
 9,Focus Flow,LoRoom,lofi,focused,0.40,80,0.59,0.60,0.78
 10,Rooftop Lights,Indigo Parade,indie pop,happy,0.76,124,0.81,0.82,0.35
+11,Porchlight Letters,Willow & Pine,folk,relaxed,0.33,84,0.62,0.45,0.93
+12,Block Party Physics,Kato Verse,hip hop,intense,0.86,96,0.55,0.84,0.08
+13,Velvet Hours,Sienna Vale,r&b,romantic,0.48,88,0.66,0.70,0.34
+14,Glass Cathedral,Aurelia Quartet,classical,focused,0.22,66,0.50,0.20,0.97
+15,Iron Tide,Voltline,metal,intense,0.97,168,0.30,0.52,0.03
+16,Dust Road Radio,Hank Marlow,country,happy,0.64,104,0.78,0.66,0.62
+17,Circuit Bloom,Pixel Harbor,electronic,happy,0.88,128,0.74,0.90,0.04
+18,Rain on Tin,Willow & Pine,folk,sad,0.26,70,0.24,0.33,0.90
+19,Low Tide Lullaby,Orbit Bloom,ambient,relaxed,0.18,56,0.58,0.25,0.95
+20,Sol y Sombra,Marisol Cruz,latin,happy,0.80,102,0.86,0.91,0.28
+21,Blue Hour,Slow Stereo,jazz,moody,0.41,76,0.38,0.48,0.82
+22,Afterglow Static,Indigo Parade,indie pop,moody,0.58,108,0.44,0.64,0.40
+23,Deep Work,LoRoom,lofi,focused,0.38,74,0.55,0.55,0.74
+24,Neon Sprint,Max Pulse,electronic,intense,0.95,140,0.62,0.86,0.03
+25,Second Chances,Sienna Vale,r&b,sad,0.36,72,0.28,0.52,0.46
+26,Garage Daydream,The Offcuts,rock,happy,0.79,136,0.72,0.61,0.15
+27,Midnight Cipher,Kato Verse,hip hop,moody,0.66,90,0.40,0.78,0.12
+28,Island Hours,Coral Drift,reggae,chill,0.50,82,0.80,0.76,0.52
+29,Starlit Waltz,Aurelia Quartet,classical,romantic,0.30,92,0.64,0.36,0.96
+30,Chrome Horizon,Neon Echo,synthwave,intense,0.84,126,0.52,0.77,0.10

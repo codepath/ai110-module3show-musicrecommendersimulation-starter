@@ -10,15 +10,24 @@
 
 **What task did you give the agent?**
 
-<!-- Describe the goal you asked the agent to accomplish -->
+Using Claude Code, I asked for features that would extend the starter recommender to meet the final project requirements, then asked it to plan and implement them.
 
 **Prompts used:**
 
-<!-- Paste the key prompts you gave the agent -->
+1. "what features can i add based on this that can make this project better based on the requirements" (with the project learning goals pasted in)
+2. "implement this in clean, appealing way"
+3. "plan the feature first" (I stopped the implementation and reviewed a written plan before approving it)
 
 **What did the agent generate or change?**
 
-<!-- List the files edited, code generated, or commands run -->
+- `src/recommender.py`: implemented loading, scoring, ranking, diversity re-ranking and explanations
+- New modules: `src/guardrails.py`, `src/parser.py`, `src/pipeline.py`, `src/run_log.py`, `src/evaluate.py`
+- `src/main.py`: rewritten as a CLI that accepts a free-text request
+- `app.py`: Streamlit interface
+- `data/songs.csv`: 20 fictional songs added (10 to 30)
+- `tests/`: 29 new tests (31 in total)
+- `README.md` and `model_card.md`: documentation and evaluation results
+- Commands run: `pytest`, `python -m src.main`, `python -m src.evaluate`, and a headless Streamlit smoke test
 
 **What did you verify or fix manually?**
 
